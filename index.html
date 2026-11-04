@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mars Meridian</title>
+<meta name="description" content="Mars Meridian: the time on Mars, every lander and rover, and the news from the red planet. Support and privacy policy.">
+<style>
+  :root {
+    --bg: #0b0d14; --surface: #161924; --text: #f3e9dd; --mid: #c9b8a6; --dim: #8a7d72;
+    --accent: #e8643c; --gold: #f4c152; --line: #262a38;
+  }
+  @media (prefers-color-scheme: light) {
+    :root { --bg: #fbf6f0; --surface: #f1e7dc; --text: #2a211c; --mid: #5e4f45; --dim: #8a7a6e;
+            --accent: #c84a22; --gold: #a8740b; --line: #e3d6c8; }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 0 20px 64px; }
+  a { color: var(--accent); }
+  nav { display: flex; gap: 20px; justify-content: center; padding: 18px 0; font-size: 15px; }
+  nav a { color: var(--mid); text-decoration: none; }
+  nav a:hover { color: var(--text); }
+
+  header { text-align: center; padding: 40px 0 48px; }
+  .planet { width: 120px; height: 120px; margin: 0 auto 28px; border-radius: 50%;
+            background: radial-gradient(circle at 35% 30%, #f0a070, #c8552c 45%, #7a2a14 80%, #4a170a);
+            box-shadow: 0 0 60px rgba(232, 100, 60, .35), inset -14px -10px 30px rgba(0,0,0,.35); }
+  h1 { font-size: 40px; line-height: 1.1; margin: 0 0 12px; letter-spacing: -.5px; }
+  .tagline { color: var(--mid); font-size: 19px; margin: 0 auto; max-width: 520px; }
+
+  section { padding: 40px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 26px; margin: 0 0 16px; }
+  h3 { font-size: 18px; margin: 28px 0 6px; }
+  p, li { color: var(--mid); }
+  .kicker { font: 600 12px/1 ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: 2px;
+            color: var(--accent); text-transform: uppercase; margin-bottom: 10px; }
+
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px;
+              padding: 0; list-style: none; margin: 0; }
+  .features li { background: var(--surface); border-radius: 16px; padding: 16px 18px; margin: 0; }
+  .features strong { display: block; color: var(--text); margin-bottom: 2px; }
+
+  .contact { background: var(--surface); border-radius: 18px; padding: 20px 22px; margin: 20px 0; }
+  .contact p { margin: 4px 0; }
+  .contact a { font-weight: 600; word-break: break-all; }
+
+  footer { text-align: center; color: var(--dim); font-size: 14px; padding-top: 32px; border-top: 1px solid var(--line); }
+  @media (max-width: 480px) { h1 { font-size: 32px; } header { padding: 24px 0 36px; } }
+</style>
+</head>
+<body>
+<main>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#support">Support</a>
+    <a href="#privacy">Privacy</a>
+  </nav>
+
+  <header>
+    <div class="planet" aria-hidden="true"></div>
+    <h1>Mars Meridian</h1>
+    <p class="tagline">The time on Mars, every lander and rover that ever made it there, and a little rover friend called Meri.</p>
+  </header>
+
+  <section id="about">
+    <div class="kicker">About</div>
+    <h2>Your window to Mars</h2>
+    <ul class="features">
+      <li><strong>Mars time</strong>Coordinated Mars Time and the local time at every landing site, sol by sol.</li>
+      <li><strong>Landers &amp; rovers</strong>Every mission on the surface, past and present, on a map and a globe.</li>
+      <li><strong>Orbiters</strong>The spacecraft circling Mars and what they do.</li>
+      <li><strong>Distance &amp; signal</strong>How far Mars is right now, how long a signal takes, and the Martian season.</li>
+      <li><strong>Events</strong>Upcoming oppositions, conjunctions and more, with optional reminders.</li>
+      <li><strong>Widgets</strong>Mars time on your Home Screen and Lock Screen.</li>
+    </ul>
+    <p>Available in English, German and Italian.</p>
+  </section>
+
+  <section id="support">
+    <div class="kicker">Support</div>
+    <h2>Need help?</h2>
+    <p>Found a bug, have an idea, or a question about the app? Get in touch. You can also write to us from inside the app: open the Info page and tap “Send an idea or report a bug”.</p>
+    <div class="contact">
+      <p>Email: <a href="mailto:marsmeridianapp@gmail.com">marsmeridianapp@gmail.com</a></p>
+      <p>Instagram: <a href="https://www.instagram.com/marsmeridian_app">@marsmeridian_app</a></p>
+    </div>
+
+    <h3>Notifications don't arrive</h3>
+    <p>Check that notifications for Mars Meridian are turned on in the iPhone Settings app under Notifications, and that the event reminders are switched on in the app.</p>
+    <h3>The widget shows the wrong time</h3>
+    <p>Widgets refresh on a schedule set by iOS. Opening the app once usually brings them up to date.</p>
+    <h3>Can I change the language?</h3>
+    <p>Yes, in the app's Settings. By default it follows your iPhone's language.</p>
+  </section>
+
+  <section id="privacy">
+    <div class="kicker">Privacy policy</div>
+    <h2>Your data stays on your iPhone</h2>
+    <p>Last updated: 4 November 2026</p>
+    <p>Mars Meridian does not collect, store or share any personal data. There are no accounts, no ads, no analytics and no tracking of any kind.</p>
+
+    <h3>Data on your device</h3>
+    <p>Your settings, such as language, theme and units, are saved only on your iPhone so the app and its widgets can use them. They are never sent to us or anyone else, and deleting the app deletes them.</p>
+
+    <h3>Notifications</h3>
+    <p>If you turn on event reminders, they are scheduled on your iPhone. No information is sent anywhere to deliver them.</p>
+
+    <h3>Tips</h3>
+    <p>Tips are handled entirely by Apple through the App Store. We never see your payment details or who you are; Apple's privacy policy applies to these purchases.</p>
+
+    <h3>Feedback by email</h3>
+    <p>If you choose to send feedback, it is sent as an email from your own mail app, so we receive your email address and your message. If you leave the option on, the email also includes the app version, iOS version, iPhone model and app language, to help track down bugs. We use this only to reply to you and improve the app, never share it, and delete it on request.</p>
+
+    <h3>Links</h3>
+    <p>The app links to our Instagram page. Opening it takes you to Instagram, whose own privacy policy applies.</p>
+
+    <h3>Children</h3>
+    <p>The app collects no data from anyone, including children.</p>
+
+    <h3>Changes and contact</h3>
+    <p>If this policy changes, the new version will be posted on this page with a new date. Questions? Write to <a href="mailto:marsmeridianapp@gmail.com">marsmeridianapp@gmail.com</a>.</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Mars Meridian</p>
+  </footer>
+</main>
+</body>
+</html>
